@@ -1,0 +1,11 @@
+/* Page-specific helpers. Shared design tokens and components live in style.css. */
+.oval-box-container { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; margin-top: 24px; }
+.oval-box {
+    width: min(300px, 100%); min-height: 190px; padding: 25px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; border-radius: 22px; color: #172033;
+    background: #fff; border: 1px solid #e5eaf2;
+    box-shadow: 0 18px 50px rgba(24,45,85,.09);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+.oval-box:hover { transform: translateY(-5px); box-shadow: 0 24px 55px rgba(24,45,85,.13); }
